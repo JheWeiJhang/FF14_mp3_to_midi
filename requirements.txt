@@ -1,0 +1,23 @@
+# FF14 MP3 to MIDI 轉換工具依賴套件
+#
+# ⚠ 注意：因 Python 3.11+ 與 TensorFlow 不相容，請用以下方式安裝：
+#   1. pip install basic-pitch --no-deps
+#   2. pip install onnxruntime mir-eval "resampy<0.4.3,>=0.2.2" scikit-learn "scipy>=1.4.1" pretty_midi librosa soundfile audioread tkinterdnd2
+#
+# 或直接執行：python install.py
+#
+# 關於 FFmpeg：
+#   程式啟動時會自動從 GitHub 下載 FFmpeg（LGPL 版），不需手動安裝。
+#   開發者若已安裝 imageio-ffmpeg，也可直接使用（選用）。
+
+onnxruntime>=1.14.0
+# imageio-ffmpeg  # 選用：已安裝則使用，未安裝則程式啟動時自動下載 FFmpeg
+mir-eval>=0.6
+resampy>=0.2.2,<0.4.3
+scikit-learn
+scipy>=1.4.1
+pretty_midi>=0.2.9
+librosa>=0.8.0
+soundfile>=0.12.0
+audioread>=3.1.0
+tkinterdnd2>=0.4.3
